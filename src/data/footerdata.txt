@@ -1,0 +1,35 @@
+company:
+
+about
+blogs
+jobs
+press
+partners
+
+solutions:
+
+marketing 
+analytics
+commerce 
+insights
+support
+
+documentation:
+
+guides
+api status
+
+legal:
+
+claim
+privacy
+terms
+
+
+
+
+c my company. all rights reserved
+made with love by me
+icons made by freepik from www.freepik.com
+
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPE9VD7hC5m5iUcMPpHnJWJj37QdoVWgzLsg&s
